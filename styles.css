@@ -1,0 +1,137 @@
+:root {
+  box-sizing: border-box;
+  --primary-font: "Amatic";
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: var(--primary-font), "Arial";
+}
+
+body {
+  min-height: 100dvh;
+}
+
+@font-face {
+  font-family: "Amatic";
+  src:
+    url("./font/AmaticSC-Regular.woff2") format("woff2"),
+    url("./font/AmaticSC-Regular.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+.container {
+  display: flex;
+  min-height: 100dvh;
+  justify-content: center;
+  width: 100%;
+}
+
+main {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  max-width: 800px;
+  width: 100%;
+}
+
+.brand__section {
+  display: flex;
+  align-items: center;
+  background-image: url("./images/pattern.jpg");
+  width: 50%;
+  height: 700px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.brand__logo-container {
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  background-color: rgba(0, 0, 0, 0.3);
+  width: 100%;
+  padding: 50px 15px;
+}
+
+.section__form {
+  min-height: 700px;
+}
+
+.intro {
+  background-color: #f9fafb;
+  font-size: 24px;
+  max-width: 100%;
+  padding: 10px 25px;
+}
+
+.intro p {
+  max-width: 260px;
+}
+
+.form {
+  font-size: 24px;
+}
+
+.form__fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px 45px;
+  grid-template-rows: repeat(3, 1fr);
+  padding: 20px 30px;
+}
+
+.form__field {
+  display: flex;
+  flex-direction: column;
+}
+
+h1 {
+}
+
+h2 {
+  color: #ee9fb1;
+  grid-column-start: 1;
+  grid-column-end: 3;
+  padding: 5px 30px;
+}
+
+.form__action.form__login {
+  padding-top: 15px;
+}
+.form__actions {
+  background-color: #f9fafb;
+  font-size: 20px;
+  padding-top: 20px;
+  min-height: 270px;
+  height: 100%;
+  padding: 20px 30px;
+}
+
+button {
+  border: none;
+  color: white;
+  background-color: #ee9fb1;
+  padding: 5px 15px;
+  border-radius: 5px;
+  font-size: 18px;
+}
+
+a:link {
+  text-decoration: none;
+}
+
+a {
+  color: #ee9fb1;
+}
+
+input:user-invalid {
+  border-color: red;
+}
